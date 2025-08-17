@@ -1,0 +1,80 @@
+h1{
+    color: rgb(255, 0, 170);
+    font-family: 'Times New Roman', Times, serif;
+}
+h2{
+    color:crimson;
+    font-family: 'Times New Roman', Times, serif;
+}
+h3{
+    color: orangered;
+}
+div{
+    color: blueviolet;
+}
+strong{
+    color:orangered;
+}
+p + li + label{
+    color:coral;
+}
+.footer{
+    background-color: azure;
+    position: fixed;
+}
+*{
+    font-family: monospace;
+}
+#grad1{
+    margin: auto;
+    background-image: linear-gradient(white,yellow);
+    color: black;
+    font-size: 25px;
+    font-weight: bold;
+    text-shadow: 2px 2px 1px #CC5500;
+    box-shadow: 9px 9px 5px #301934;
+    text-indent: 0%;
+}
+@keyframes example {
+    0% {background-image:url("download.gif");}
+    25% {background-image:url("download.png");}
+    50% {background-image:url("download.jpeg");}
+    100% {background-image:url("images.jpeg");}
+}
+#div1{
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    animation-name: example;
+    animation-duration: 4s;
+}
+h3::first-letter{
+     font-size: large;
+     color: cyan;
+}
+ul li::before{
+    content: "🐅 ";
+}
+ul li::after{
+     content: "🩷 ";
+}
+ul li:nth-child(1){
+    background-color: blue;
+}
+footer{
+    background-color: white;
+    position:fixed;
+    left: 0;
+    bottom: 0;
+    width:100%;
+    text-align: left;
+}
+#hw{
+    float: right;
+}
+#da{
+    color: orange;
+}
+#pa{
+    background-color: gray;
+}
